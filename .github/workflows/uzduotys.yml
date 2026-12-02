@@ -6,12 +6,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: echo "Task 1"
-   task2:
+  task2:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "Task 2": exit 1
-   task3:
+      - run: echo "Task 2"; exit 1
+  task3:
     runs-on: ubuntu-latest
     steps:
       - run: echo "Task 3"
-
