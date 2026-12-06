@@ -5,7 +5,8 @@ jobs:
   task1:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "Task 1"
+      - uses: actions/checkout@v6
+      - run: ./1-pamoka/uzduotys/task1.sh
   task2:
     runs-on: ubuntu-latest
     steps:

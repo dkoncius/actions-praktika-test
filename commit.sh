@@ -15,4 +15,4 @@ if [[ -z "$commit_message" ]]; then
   read -r -p "Įrašyk commit žinutę: " commit_message
 fi
 
-git add . && git commit -m "$commit_message" && git push
+git add . && git commit -m "$commit_message" && git push && gh run watch
