@@ -1,0 +1,10 @@
+name: Sveikas
+on: push
+
+jobs:
+  sveikas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - run: ./pavyzdziai/sveikas-testas.sh
+        working-directory: 1-pamoka
