@@ -1,0 +1,13 @@
+name: Bash projektas
+on: push
+
+jobs:
+  testas:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Užkraunam repozitorijos failus
+        uses: actions/checkout@v6
+
+      - name: Leidžiam testą
+        run: ./projekto-patikra-testas.sh
+        working-directory: failai
